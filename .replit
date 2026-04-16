@@ -1,0 +1,1 @@
+run = "cd HOMEENERGYADVISOR-main/HOMEENERGYADVISOR-main/HOMEENERGYADVISOR-main && python app.py"
